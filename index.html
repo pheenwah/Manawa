@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music API Project</title>
+    <link rel="icon" type="image/png" href="images/koru_logo1.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link href="icons/css/uicons-regular-rounded.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo-container">
+        <img src="images/koru_logo1.png" alt="Manawa Logo" class="logo" />
+      </div>
+      <div class="header-text">
+        <h1>Manawa Music</h1>
+        <p class="caption">
+          Your One Stop Shop for the Best Music Aotearoa Has to Offer!
+        </p>
+      </div>
+      <div class="icons">
+        <i class="fi fi-rr-home" aria-label="Home"></i>
+        <i class="fi fi-rr-shopping-cart" aria-label="Shopping Cart"></i>
+        <i class="fi fi-rr-heart" aria-label="Wishlist"></i>
+        <i class="fi fi-rr-user" aria-label="Account"></i>
+      </div>
+    </header>
+    <main>
+      <div class="welcome-filters-container">
+        <div class="welcome-text-box">
+          <h2 class="welcome">
+            Kia ora and welcome to Manawa - we hope you have fun exploring!
+          </h2>
+          <p class="about-content">
+            Manawa Music was created to function as an encyclopaedia for
+            quintessentially Kiwi music. There's something inheritantly special
+            about music that comes from the land of the long white cloud - be it
+            traditional Maori waiata, old school Kiwiana, or classic drum and
+            bass. There is so much diversity and mana coming from our homegrown
+            artists and for all those homesick Kiwi expats and travellers, we
+            now have a little slice of home via our Manawa Music Library. And to
+            all those who live over the seas and have not yet had the pleasure
+            to visit New Zealand, here is your chance to explore it from where
+            you are, through these aural vibrations. Manawa means heart or
+            heartbeat - and this site aims to flood every chamber with the rich
+            pulse, rhythm and lifeforce of Aotearoa. Let the music flow through
+            you, just as a heart would pump blood around the body.
+          </p>
+          <div class="welcome-content">
+            <div class="search-section">
+              <div class="nz-only-wrapper">
+                <label>
+                  <input type="checkbox" id="nz-only-filter" checked />
+                  Only NZ Artists
+                </label>
+              </div>
+              <div class="search-controls">
+                <select id="search-by-dropdown">
+                  <option value="all" selected>All</option>
+                  <option value="artist">Artist</option>
+                  <option value="release">Release</option>
+                  <option value="label">Label</option>
+                </select>
+                <div class="search-input-wrapper">
+                  <input
+                    type="text"
+                    id="music-search"
+                    placeholder="Search..."
+                  />
+                  <button id="search-button" class="search-icon">
+                    <i class="fi fi-rr-search" aria-label="Search"></i>
+                  </button>
+                </div>
+                <div id="suggestions-container">
+                  <div id="no-results">No Results Found...</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="filters">
+          <h2>Filters</h2>
+          <h4 id="genre-type">Genres:</h4>
+          <label
+            ><input
+              type="checkbox"
+              value="pop"
+              class="genre-filter"
+            />Pop</label
+          ><label
+            ><input
+              type="checkbox"
+              value="rock"
+              class="genre-filter"
+            />Rock</label
+          ><label
+            ><input
+              type="checkbox"
+              value="soul"
+              class="genre-filter"
+            />Soul</label
+          ><label
+            ><input
+              type="checkbox"
+              value="funk"
+              class="genre-filter"
+            />Funk</label
+          ><label
+            ><input
+              type="checkbox"
+              value="blues"
+              class="genre-filter"
+            />Blues</label
+          ><label
+            ><input
+              type="checkbox"
+              value="rnb"
+              class="genre-filter"
+            />RnB</label
+          ><label
+            ><input
+              type="checkbox"
+              value="country"
+              class="genre-filter"
+            />Country</label
+          ><label
+            ><input
+              type="checkbox"
+              value="metal"
+              class="genre-filter"
+            />Metal</label
+          ><label
+            ><input
+              type="checkbox"
+              value="jazz"
+              class="genre-filter"
+            />Jazz</label
+          ><label
+            ><input
+              type="checkbox"
+              value="folk"
+              class="genre-filter"
+            />Folk</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              value="classical"
+              class="genre-filter"
+            />Classical</label
+          ><label
+            ><input
+              type="checkbox"
+              value="electronic"
+              class="genre-filter"
+            />Electronic</label
+          >
+          <h4 id="year-type">Decade:</h4>
+          <label
+            ><input
+              type="checkbox"
+              value="50's"
+              class="decade-filter"
+            />1950's</label
+          ><label
+            ><input
+              type="checkbox"
+              value="1960's"
+              class="decade-filter"
+            />1960's</label
+          ><label
+            ><input
+              type="checkbox"
+              value="1970's"
+              class="decade-filter"
+            />1970's</label
+          ><label
+            ><input
+              type="checkbox"
+              value="1980's"
+              class="decade-filter"
+            />1980's</label
+          ><label
+            ><input
+              type="checkbox"
+              value="1990's"
+              class="decade-filter"
+            />1990's</label
+          ><label
+            ><input
+              type="checkbox"
+              value="2000's"
+              class="decade-filter"
+            />2000's</label
+          ><label
+            ><input
+              type="checkbox"
+              value="2010's"
+              class="decade-filter"
+            />2010's</label
+          ><label
+            ><input
+              type="checkbox"
+              value="2020's"
+              class="decade-filter"
+            />2020's</label
+          >
+          <h4 id="filter-type">Format:</h4>
+          <label
+            ><input
+              type="checkbox"
+              value="Vinyl"
+              class="format-filter"
+            />Vinyl</label
+          ><label
+            ><input type="checkbox" value="CD" class="format-filter" />CD</label
+          ><label
+            ><input
+              type="checkbox"
+              value="Digital"
+              class="format-filter"
+            />Digital</label
+          >
+          <button id="refresh-button" style="cursor: pointer">Clear All</button>
+        </div>
+      </div>
+      <div id="cards-container">
+        <div class="pagination">
+          <button id="prev-btn">Prev</button>
+          <span id="page-indicator">Page 1</span>
+          <button id="next-btn">Next</button>
+        </div>
+        <div id="message" aria-live="polite"></div>
+      </div>
+      <script src="homepage.js"></script>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; 2025 Manawa Music | Arohanui ki a koe</p>
+    </footer>
+  </body>
+</html>
